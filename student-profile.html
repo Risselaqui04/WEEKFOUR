@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Profile</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- SweetAlert2 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary" href="student profile.html">MyProfile</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="student profile.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="personal-info.html">Personal Info</a></li>
+        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+        <li class="nav-item"><a class="nav-link" href="work-experience.html">Work Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Landing Page / Hero -->
+<section id="home" class="d-flex align-items-center justify-content-center text-center" style="height:100vh; background:#0077b6; color:white;">
+  <div>
+    <img src="my-profile.jpg" alt="Profile" class="rounded-circle mb-3" width="300">
+    <h1 class="fw-bold">Hi, I’m Charisse A. Laqui</h1>
+    <h3 class="mb-4">Welcome to My Student Profile</h3>
+    <h3 class="mb-4">Aspiring Web Developer | Tech Enthusiast</h3>
+    <button id="contactBtn" class="btn btn-outline-light btn-lg">Contact Me</button>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- SweetAlert2 JS -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+<script>
+  document.getElementById("contactBtn").addEventListener("click", function() {
+    Swal.fire({
+      title: '👋 Good Day!',
+      html: `
+        <p>Thank you for visiting my profile!</p>
+        <p>Please contact me here:</p>
+        
+        <hr>
+        <p><strong>Email:</strong> laquicharisse27@example.com</p>
+        <p><strong>Phone:</strong> +63 906 285 5488</p>
+      `,
+      icon: 'info',
+      confirmButtonText: 'Close',
+      confirmButtonColor: '#0077b6'
+    });
+  });
+</script>
+
+
+</body>
+</html>
